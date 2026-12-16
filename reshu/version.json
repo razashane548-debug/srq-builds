@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 15,
-  "latestVersionName": "0.3.13-r8",
+  "latestVersionCode": 19,
+  "latestVersionName": "0.3.20-diagnostic",
   "apkUrl": "https://razashane548-debug.github.io/srq-builds/reshu/",
   "features": [
-    "Indian Punjabi app language and compatible pa-IN voices, plus camera-to-book OCR.",
-    "Offline English/Hindi/Urdu translation with consent-based model downloads.",
-    "Text notes, chapters, quotes, ratings, vocabulary export and page-based reading goals.",
-    "Encrypted library/bookmark metadata backup, reading widget and audio help.",
-    "Improved whole-book audio export, with separate optional push and usage-sharing choices."
+    "The report button now opens the SR Studio Telegram bot; the app no longer publishes a WhatsApp number.",
+    "About has the SR Studio Telegram channel and group, the website, email support, the privacy policy and the terms of use.",
+    "About says plainly that this is a public release of an app that is still being tested.",
+    "The report screen now explains exactly what a report can contain before you send it, including the optional spoken-audio recording.",
+    "Text extraction now honours ActualText, so some PDFs that showed garbled characters read correctly."
   ]
 }
