@@ -2,19 +2,19 @@
 
 A free, ad-free Android app for reading and listening to documents, designed with TalkBack users in mind.
 
-[Download and installation help](https://srstudio.dpdns.org/apps/reshu/) | [Public v0.3.13-r8 release](https://github.com/razashane548-debug/srq-builds/releases/tag/reshu-v0.3.13-r8)
+[Download and installation help](https://srstudio.dpdns.org/apps/reshu/) | [Public v0.3.21 release](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.21)
 
-[![Latest GitHub pre-release](https://img.shields.io/github/v/release/razashane548-debug/srq-builds?include_prereleases)](https://github.com/razashane548-debug/srq-builds/releases/tag/reshu-v0.3.13-r8)
-[![GitHub release asset downloads](https://img.shields.io/github/downloads/razashane548-debug/srq-builds/total)](https://github.com/razashane548-debug/srq-builds/releases/tag/reshu-v0.3.13-r8)
+[![Latest GitHub pre-release](https://img.shields.io/github/v/release/razashane548-debug/srq-builds?include_prereleases)](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.21)
+[![GitHub release asset downloads](https://img.shields.io/github/downloads/razashane548-debug/srq-builds/total)](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.21)
 
 The download badge counts all release asset downloads, not unique people, installs or active users.
 
 ## Current public release
 
-- Version 0.3.13-r8, version code 15. Public pre-release, not a final release.
+- Version 0.3.21, version code 20. Public release; this build has not been checked on a phone yet.
 - Android 6.0 or later. Direct APK download, not a Google Play listing.
-- File size: 75,395,258 bytes (71.9 MiB).
-- SHA256: `045d5c889ae30bcb66c1e41875c9fda8b65b838c4cc5db6a9ab082a11cb89ae7`.
+- File size: 79,101,883 bytes (75.4 MiB).
+- SHA256: `e71d9a21d7b1ec87add490ed2de43c321437913819272f62ed0c8f12cd59d3a7`.
 - No ads or in-app purchases in this public version.
 - App text: English, Hindi, Urdu and Indian Punjabi.
 
@@ -32,9 +32,9 @@ OCR, translation and reading order can be wrong. Not every scanned PDF can be re
 
 Keep Google Play Protect on and scan the APK before installing. If it identifies the app as harmful, stop rather than bypassing the warning.
 
-## Real v0.3.13-r8 screenshots
+## Screenshots
 
-These are frames from an October 1 recording showing v0.3.13-r8. They show the interface, not proof that every feature or device has been tested.
+These are frames from an October 1 recording of the public app. They show the interface, not proof that every feature or device has been tested.
 
 <img src="https://srstudio.dpdns.org/images/reshu-v035-reading-actions.webp" width="320" alt="Reshu reading actions with TalkBack focus on Skip by.">
 
@@ -43,3 +43,4 @@ These are frames from an October 1 recording showing v0.3.13-r8. They show the i
 ## About this repository
 
 This is the public release/download repository. Reshu's app source is private; this is not an open-source code release. Development builds are not proof that a feature has shipped in the public version.
+
