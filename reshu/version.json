@@ -1,12 +1,10 @@
 {
-  "latestVersionCode": 19,
-  "latestVersionName": "0.3.20-diagnostic",
+  "latestVersionCode": 20,
+  "latestVersionName": "0.3.21",
   "apkUrl": "https://razashane548-debug.github.io/srq-builds/reshu/",
   "features": [
-    "The report button now opens the SR Studio Telegram bot; the app no longer publishes a WhatsApp number.",
-    "About has the SR Studio Telegram channel and group, the website, email support, the privacy policy and the terms of use.",
-    "About says plainly that this is a public release of an app that is still being tested.",
-    "The report screen now explains exactly what a report can contain before you send it, including the optional spoken-audio recording.",
-    "Text extraction now honours ActualText, so some PDFs that showed garbled characters read correctly."
+    "Fixed major issues.",
+    "Reading and search are now more stable.",
+    "Small fixes for smoother use."
   ]
 }
