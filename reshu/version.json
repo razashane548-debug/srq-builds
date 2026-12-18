@@ -1,10 +1,12 @@
 {
-  "latestVersionCode": 20,
-  "latestVersionName": "0.3.21",
+  "latestVersionCode": 21,
+  "latestVersionName": "0.3.22",
   "apkUrl": "https://razashane548-debug.github.io/srq-builds/reshu/",
   "features": [
-    "Fixed major issues.",
-    "Reading and search are now more stable.",
-    "Small fixes for smoother use."
+    "Home screen: Settings and the bottom buttons are reachable again",
+    "Reading controls: the three speed presets are separate and say which one is selected",
+    "Keep / Remove / Cancel are now three separate buttons, so Remove can't be hit by mistake",
+    "Page tools: every page is listed and selectable, and the delete button names its page",
+    "Empty library now says so, and buttons are no longer clipped at the bottom edge"
   ]
 }
