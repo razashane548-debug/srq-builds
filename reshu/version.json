@@ -1,12 +1,11 @@
 {
-  "latestVersionCode": 21,
-  "latestVersionName": "0.3.22",
+  "latestVersionCode": 23,
+  "latestVersionName": "0.3.23",
   "apkUrl": "https://razashane548-debug.github.io/srq-builds/reshu/",
   "features": [
-    "Home screen: Settings and the bottom buttons are reachable again",
-    "Reading controls: the three speed presets are separate and say which one is selected",
-    "Keep / Remove / Cancel are now three separate buttons, so Remove can't be hit by mistake",
-    "Page tools: every page is listed and selectable, and the delete button names its page",
-    "Empty library now says so, and buttons are no longer clipped at the bottom edge"
+    "Reading screen scrolls now, so the controls under an open panel are reachable",
+    "The three speed presets say which one is active and are the same height",
+    "Page tools lists every page, and each page can be selected",
+    "Delete page names the page it will delete"
   ]
 }
