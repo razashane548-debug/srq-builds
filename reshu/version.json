@@ -1,11 +1,12 @@
 {
-  "latestVersionCode": 22,
-  "latestVersionName": "0.3.23",
-  "apkUrl": "https://razashane548-debug.github.io/srq-builds/reshu/",
+  "latestVersionCode": 24,
+  "latestVersionName": "0.3.24",
+  "apkUrl": "https://github.com/razashane548-debug/srq-builds/releases/download/v0.3.24/reshu-0.3.24.apk",
   "features": [
-    "Reading screen scrolls now, so the controls under an open panel are reachable",
-    "The three speed presets say which one is active and are the same height",
-    "Page tools lists every page, and each page can be selected",
-    "Delete page names the page it will delete"
+    "Phone-to-phone book transfer, with Accept before every transfer, 2 GB per file and 5 files per session.",
+    "A Wi-Fi-only switch in Settings; turn it off to allow mobile data, with a spoken notice on the transfer screen.",
+    "Received books are checked against the sender's SHA-256, and a mismatched file is deleted.",
+    "Reports are opt-in: a plain YES or NO screen on first open and after every update.",
+    "An optional home network name list for transfers."
   ]
 }
