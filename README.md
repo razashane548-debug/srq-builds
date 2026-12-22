@@ -2,19 +2,19 @@
 
 A free, ad-free Android app for reading and listening to documents, designed with TalkBack users in mind.
 
-[Download and installation help](https://srstudio.dpdns.org/apps/reshu/) | [Public v0.3.21 release](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.21)
+[Download and installation help](https://srstudio.dpdns.org/apps/reshu/) | [Public v0.3.24 release](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.24)
 
-[![Latest GitHub pre-release](https://img.shields.io/github/v/release/razashane548-debug/srq-builds?include_prereleases)](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.21)
-[![GitHub release asset downloads](https://img.shields.io/github/downloads/razashane548-debug/srq-builds/total)](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.21)
+[![Latest GitHub release](https://img.shields.io/github/v/release/razashane548-debug/srq-builds)](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.24)
+[![GitHub release asset downloads](https://img.shields.io/github/downloads/razashane548-debug/srq-builds/total)](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.24)
 
 The download badge counts all release asset downloads, not unique people, installs or active users.
 
 ## Current public release
 
-- Version 0.3.21, version code 20. Public release; this build has not been checked on a phone yet.
+- Version 0.3.24, version code 24. Public release.
 - Android 6.0 or later. Direct APK download, not a Google Play listing.
-- File size: 79,101,883 bytes (75.4 MiB).
-- SHA256: `e71d9a21d7b1ec87add490ed2de43c321437913819272f62ed0c8f12cd59d3a7`.
+- File size: 79,146,115 bytes (75.5 MiB).
+- SHA256: `c06e41056f932e890cc38d6239b2d355f13de283f9a2bdba848104b1ef625f9a`.
 - No ads or in-app purchases in this public version.
 - App text: English, Hindi, Urdu and Indian Punjabi.
 
