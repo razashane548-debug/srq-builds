@@ -5,7 +5,7 @@
   "apkFileUrl": "https://github.com/razashane548-debug/srq-builds/releases/download/v0.3.24/reshu-0.3.24.apk",
   "latestSha256": "c06e41056f932e890cc38d6239b2d355f13de283f9a2bdba848104b1ef625f9a",
   "features": [
-    "Phone-to-phone book transfer, with Accept before every transfer, 2 GB per file and 5 files per session.",
+    "Receives a book from a sender on the same network. A sender script is required; the phone shows a PIN, every transfer needs an Accept, up to 2 GB per file and five files per session.",
     "A Wi-Fi-only switch in Settings; turn it off to allow mobile data, with a spoken notice on the transfer screen.",
     "Received books are checked against the sender's SHA-256, and a mismatched file is deleted.",
     "Reports are opt-in: a plain YES or NO screen on first open and after every update.",
