@@ -22,3 +22,17 @@ SR Studio app that lives here.
 9. **Say the limits in the release body.** A release that cannot state its own test status is not ready.
 10. **The mirror is not a second site.** This repository's GitHub Pages copy exists only because the in-app
     updater reads `reshu/version.json`. Every other page redirects to the canonical site.
+
+## Tokens that exist on the account and were not created here
+
+Two classic personal access tokens predate this cleanup and are still live on razashane548-debug's account. They
+are recorded so the next audit does not rediscover them as a surprise. Neither was created by the automation that
+maintains this repository, and neither value is known to it.
+
+| Token name | Created | Scope, as far as it is known |
+| --- | --- | --- |
+| CI security replacement 2026-10-28 | 28 October 2026 | repository access for the CI replacement work |
+| reshhub-bridge Worker dispatch+read 2026-10-17 | 17 October 2026 | dispatch and read access for the Reshhub bridge Worker |
+
+Removing them is the owner's decision, not the automation's. Rule 7 above still holds for everything created
+from now on: a token is for a batch of work, revoked the same day.
