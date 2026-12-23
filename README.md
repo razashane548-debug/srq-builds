@@ -28,9 +28,11 @@ The download badge counts all release asset downloads, not unique people, instal
 
 ## Known limits
 
-OCR, translation and reading order can be wrong. Not every scanned PDF can be read aloud. Speech and file-picker behavior depend on your phone. Audio export may fail on low-storage phones. Device regression checks for the September 30 security replacement remain pending. No all-device compatibility or security certification is claimed.
+OCR, translation and reading order can be wrong. Not every scanned PDF can be read aloud. Speech and file-picker behavior depend on your phone. Audio export may fail on low-storage phones. No all-device compatibility or security certification is claimed.
 
 Keep Google Play Protect on and scan the APK before installing. If it identifies the app as harmful, stop rather than bypassing the warning.
+
+**Download only from this release or from https://srstudio.dpdns.org/apps/reshu/.** A copy from any other site may be repackaged with malware, may be signed with a different key so it will not install over your app, and will not receive security updates. Reshu uses an accessibility service, so a modified copy could read everything on your screen. Check the SHA-256 above before installing.
 
 ## Screenshots
 
