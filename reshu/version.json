@@ -1,14 +1,16 @@
 {
-  "latestVersionCode": 24,
-  "latestVersionName": "0.3.24",
+  "latestVersionCode": 29,
+  "latestVersionName": "0.4.0",
   "apkUrl": "https://razashane548-debug.github.io/srq-builds/reshu/",
-  "apkFileUrl": "https://github.com/razashane548-debug/srq-builds/releases/download/v0.3.24/reshu-0.3.24.apk",
-  "latestSha256": "c06e41056f932e890cc38d6239b2d355f13de283f9a2bdba848104b1ef625f9a",
+  "apkFileUrl": "https://github.com/razashane548-debug/srq-builds/releases/download/v0.4.0/reshu-0.4.0.apk",
+  "latestSha256": "e8cdf78829f850b3dc51a9a0f14df22a1e22963b3e26b07f01f747034f4aee08",
   "features": [
-    "Receives a book from a sender on the same network. A sender script is required; the phone shows a PIN, every transfer needs an Accept, up to 2 GB per file and five files per session.",
-    "A Wi-Fi-only switch in Settings; turn it off to allow mobile data, with a spoken notice on the transfer screen.",
-    "Received books are checked against the sender's SHA-256, and a mismatched file is deleted.",
-    "Reports are opt-in: a plain YES or NO screen on first open and after every update.",
-    "An optional home network name list for transfers."
+    "A new look: the Open Gate colours, one button style throughout, and a startup line in the app's own voice.",
+    "A spoken and drawn intro plays over Home at launch, with a Skip button and a switch in Settings; with system animations off it shows as one held frame.",
+    "Back is named Back on fourteen screens that used to say something else, and in the elements list, the voice diagnostics and braille output.",
+    "A search that finds nothing now says so.",
+    "Audio export no longer hangs on its first attempt: it warms the reading voice up, retries a stalled part once, and carries on.",
+    "When the reading voice stalls, the app says what happened and what to do, in English, Hindi, Punjabi, Punjabi (Romanised) and Urdu.",
+    "Books received from another device now land in the library, so they can be opened."
   ]
 }
