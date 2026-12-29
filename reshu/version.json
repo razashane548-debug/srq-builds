@@ -2,7 +2,7 @@
   "latestVersionCode": 29,
   "latestVersionName": "0.4.0",
   "apkUrl": "https://razashane548-debug.github.io/srq-builds/reshu/",
-  "apkFileUrl": "https://srstudio.dpdns.org/download/reshu-0.4.0.apk",
+  "apkFileUrl": "https://github.com/razashane548-debug/srq-builds/releases/download/v0.4.0/reshu-0.4.0.apk",
   "latestSha256": "e8cdf78829f850b3dc51a9a0f14df22a1e22963b3e26b07f01f747034f4aee08",
   "features": [
     "A new look: the Open Gate colours, one button style throughout, and a startup line in the app's own voice.",
