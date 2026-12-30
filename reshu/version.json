@@ -1,16 +1,10 @@
 {
-  "latestVersionCode": 29,
-  "latestVersionName": "0.4.0",
+  "latestVersionCode": 4008,
+  "latestVersionName": "0.4.8",
   "apkUrl": "https://razashane548-debug.github.io/srq-builds/reshu/",
-  "apkFileUrl": "https://github.com/razashane548-debug/srq-builds/releases/download/v0.4.0/reshu-0.4.0.apk",
-  "latestSha256": "e8cdf78829f850b3dc51a9a0f14df22a1e22963b3e26b07f01f747034f4aee08",
+  "apkFileUrl": "https://github.com/razashane548-debug/srq-builds/releases/download/v0.4.8/reshu-0.4.8.apk",
+  "latestSha256": "42dde24b8bcea9cfce45c8fb4bfa6d53077f9e1a58f7aa23f43b86ffa9c06a57",
   "features": [
-    "A new look: the Open Gate colours, one button style throughout, and a startup line in the app's own voice.",
-    "A spoken and drawn intro plays over Home at launch, with a Skip button and a switch in Settings; with system animations off it shows as one held frame.",
-    "Back is named Back on fourteen screens that used to say something else, and in the elements list, the voice diagnostics and braille output.",
-    "A search that finds nothing now says so.",
-    "Audio export no longer hangs on its first attempt: it warms the reading voice up, retries a stalled part once, and carries on.",
-    "When the reading voice stalls, the app says what happened and what to do, in English, Hindi, Punjabi, Punjabi (Romanised) and Urdu.",
-    "Books received from another device now land in the library, so they can be opened."
+    "Maintenance release: the Contact, About, privacy and terms links now open sr-studio.pages.dev. No new features and no other changes."
   ]
 }
