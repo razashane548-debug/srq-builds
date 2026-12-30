@@ -2,7 +2,7 @@
 
 A free, ad-free Android app for reading and listening to documents, designed with TalkBack users in mind.
 
-[Download and installation help](https://srstudio.dpdns.org/apps/reshu/) | [Public v0.3.24 release](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.24)
+[Download and installation help](https://sr-studio.pages.dev/apps/reshu/) | [Public v0.3.24 release](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.24)
 
 [![Latest GitHub release](https://img.shields.io/github/v/release/razashane548-debug/srq-builds)](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.24)
 [![GitHub release asset downloads](https://img.shields.io/github/downloads/razashane548-debug/srq-builds/total)](https://github.com/razashane548-debug/srq-builds/releases/tag/v0.3.24)
@@ -32,7 +32,7 @@ OCR, translation and reading order can be wrong. Not every scanned PDF can be re
 
 Keep Google Play Protect on and scan the APK before installing. If it identifies the app as harmful, stop rather than bypassing the warning.
 
-**Download only from this release or from https://srstudio.dpdns.org/apps/reshu/.** A copy from any other site may be repackaged with malware, may be signed with a different key so it will not install over your app, and will not receive security updates. Reshu uses an accessibility service, so a modified copy could read everything on your screen. Check the SHA-256 above before installing.
+**Download only from this release or from https://sr-studio.pages.dev/apps/reshu/.** A copy from any other site may be repackaged with malware, may be signed with a different key so it will not install over your app, and will not receive security updates. Reshu uses an accessibility service, so a modified copy could read everything on your screen. Check the SHA-256 above before installing.
 
 ## Screenshots
 

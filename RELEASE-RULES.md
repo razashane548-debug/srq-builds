@@ -9,7 +9,7 @@ SR Studio app that lives here.
    label in the release, the README, the site and the in-app text. Never two labels for one build.
 3. **Test builds are never public.** A build that has not passed the owner's phone test stays a draft. Drafts are
    invisible to the public; a pre-release is not. Publishing a test build as a pre-release still publishes it.
-4. **One privacy notice.** The canonical policy is https://srstudio.dpdns.org/privacy/. Mirror pages link to it;
+4. **One privacy notice.** The canonical policy is https://sr-studio.pages.dev/privacy/. Mirror pages link to it;
    they do not restate it, because a restatement drifts and then contradicts the app.
 5. **The stated download source must match the href.** If a page says the APK comes from this site, the button
    must point at this site. If it points at GitHub Releases, the page says GitHub Releases.
