@@ -38,11 +38,10 @@ Keep Google Play Protect on and scan the APK before installing. If it identifies
 
 These are frames from an October 1 recording of the public app. They show the interface, not proof that every feature or device has been tested.
 
-<img src="https://srstudio.dpdns.org/images/reshu-v035-reading-actions.webp" width="320" alt="Reshu reading actions with TalkBack focus on Skip by.">
+<img src="https://sr-studio.pages.dev/images/reshu-v035-reading-actions.webp" width="320" alt="Reshu reading actions with TalkBack focus on Skip by.">
 
-<img src="https://srstudio.dpdns.org/images/reshu-v035-voice-settings.webp" width="320" alt="Reshu voice settings showing pitch, English reading language and empty voice profiles.">
+<img src="https://sr-studio.pages.dev/images/reshu-v035-voice-settings.webp" width="320" alt="Reshu voice settings showing pitch, English reading language and empty voice profiles.">
 
 ## About this repository
 
 This is the public release/download repository. Reshu's app source is private; this is not an open-source code release. Development builds are not proof that a feature has shipped in the public version.
-
